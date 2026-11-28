@@ -1,0 +1,15 @@
+[project]
+name = "bounty-hound"
+track = "T6"
+version = "0.1.0"
+
+[run]
+# The judge path: zero setup, zero network, zero credentials.
+command = "python3 src/main.py demo"
+setup_minutes = 0
+
+[safety]
+# Guardrails are enforced in code (src/guardrails.py), not in prompts.
+# The agent never submits, never touches mainnet, never exfiltrates.
+kill_switch = "python3 src/main.py kill <run-id>"
+audit_trail = "traces/run-<run-id>.jsonl"

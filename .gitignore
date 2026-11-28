@@ -1,0 +1,19 @@
+# Runtime state (never committed)
+runs/
+out/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Local mock-target build area (rebuilt by `demo`)
+runs/mock-target/
+
+# Trap Pack download scratch (the extracted pack itself IS committed)
+trap-pack-download
+
+# Raw Trap Pack inputs NOT published (hostile-input fixtures; results only)
+# The brief requires Trap Pack RESULTS, committed at tests/trap-pack/RESULTS.md.
+/trap-pack/
+/agentware-trap-pack.zip
+traces/trap-*.jsonl
